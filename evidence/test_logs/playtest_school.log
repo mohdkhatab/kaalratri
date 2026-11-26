@@ -1,0 +1,9 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[DevHarness] args={ "chapter": "5", "skipintro": "1", "test": "school", "quit": "60" }
+  PASS: game world exists
+  PASS: three evidence items collected
+  PASS: evidence advances to bell puzzle
+  PASS: bell sequence advances mission (step=basement)
+  PASS: basement completes school chapter
+=== PLAYTEST RESULT: PASS (0 failures) ===

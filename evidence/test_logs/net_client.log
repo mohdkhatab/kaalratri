@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[DevHarness] args={ "net-join": "127.0.0.1", "quit": "35" }
+[NET] join err=0 status=connecting
+[NET] players updated: [1, 1736022265]
+[NET] players updated: [1, 1736022265]
+[NET] players updated: [1, 1736022265]
+[NET] chat HostTest: The dark is listening.
+[NET] status=connected host=false players=2
+[NET] chat ClientTest: The dark is listening.
+[NET] worlds=1 scene=GameWorld
+[NET] chapter=0 remotes=1 players=2
+[NET] RESULT=PASS

@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[DevHarness] args={ "net-host": "1", "quit": "35" }
+[NET] host err=0 status=hosting
+[NET] players updated: [1, 1736022265]
+[NET] players updated: [1, 1736022265]
+[NET] status=hosting host=true players=2
+[NET] chat HostTest: The dark is listening.
+[NET] chat ClientTest: The dark is listening.
+[NET] starting session, players=2
+[NET] worlds=1 scene=GameWorld
+[NET] chapter=0 remotes=1 players=2
+[NET] RESULT=PASS
+[NET] players updated: [1]
+[NET] players updated: [1]
+WARNING: 6 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 3 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[DevHarness] args={ "chapter": "3", "skipintro": "1", "test": "combat", "quit": "60" }
+  PASS: game world exists
+  PASS: enemy spawned
+  PASS: enemy AI detects the player (state=4)
+  PASS: melee attack damages enemy (86/110)
+  PASS: enemy attacks reduce player health
+  PASS: enemy death emits kill signal
+  PASS: boss engagement signal fires
+  PASS: boss health bar shown
+  PASS: boss health bar updates
+  PASS: save slot readable
+  PASS: mission step persisted in save
+=== PLAYTEST RESULT: PASS (0 failures) ===

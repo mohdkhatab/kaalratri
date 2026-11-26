@@ -1,0 +1,12 @@
+# Godot / build artifacts
+.godot/
+android/build/
+build/*.apk
+build/*.aab
+build/*.idsig
+build/*.keystore
+
+# Local temporary files
+*.tmp
+*.bak
+/tmp/
