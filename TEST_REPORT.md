@@ -172,9 +172,9 @@ Evidence files are in `evidence/screenshots/`. Visual checks included text wrapp
 
 ### 7.1 APK
 
-File: `build/kaalratri-release.apk`  
-Size: 83 MB (86,146,215 bytes; 132.7 MB uncompressed, 553 entries)  
-SHA-256: `a23b64de99eebe73b93e305a0422295978bfd26f8c4b5b63a22585087947147c`
+File: `build/kaalratri-release.apk` (rebuilt after the haveli redesign; published as GitHub Release asset v1.0.0 at `https://github.com/mohdkhatab/kaalratri/releases/download/v1.0.0/kaalratri-release.apk`)  
+Size: 100.2 MiB (105,087,221 bytes; 158,131,252 bytes uncompressed, 705 entries)  
+SHA-256: `4086a0732a7641270fa90ae5e67be7e7ef7bc6d11843d24dfa3cef41f7a01e2e`
 
 `aapt2 dump badging`:
 
@@ -193,16 +193,14 @@ SHA-256: `a23b64de99eebe73b93e305a0422295978bfd26f8c4b5b63a22585087947147c`
 Contents checked:
 
 - `lib/arm64-v8a/libgodot_android.so` present (69.1 MB uncompressed).
-- 57.9 MB of imported resources: 43.8 MB textures, 12.4 MB audio, 1.8 MB fonts.
+- Imported resources including the CC0 GLB characters/enemies/kits, PBR textures, audio and fonts.
 - No `tests/`, `documentation/` or `evidence/` content in the package.
 
 Warning noted: `aapt2` reports the adaptive-icon `themed_icon` XML references a missing `mipmap-anydpi-v26` path. The launcher uses the supplied 192 px and adaptive foreground/background PNGs; this warning did not affect packaging or the signed manifest. It is recorded in `BUG_REPORT.md`.
 
 ### 7.2 AAB
 
-File: `build/kaalratri.aab`  
-Size: 82 MB (86,103,706 bytes)  
-SHA-256: `43ddefc0c62ea24d21c05aa6dd26999e0c37d76308d4e899046a9ecbde5ce7b7`
+File: `build/kaalratri.aab` — **rebuild in progress at report time**; will be attached to the GitHub release when finished. Previous verified bundle: 86,103,706 bytes, SHA-256 `43ddefc0c62ea24d21c05aa6dd26999e0c37d76308d4e899046a9ecbde5ce7b7`.
 
 `bundletool validate` accepts the bundle (`base` module, dex, arm64 libs, resources). `jarsigner -verify` reports `jar verified` with the same self-signed demo certificate as the APK. AAB target SDK is 36 after the final rebuild.
 

@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Structural verification for the Android artifacts. This does NOT prove the app
 # launches on a phone; it verifies package, ABI, signature and bundle contents.
-set -uo pipefail
+# NOTE: no `pipefail` here — `unzip -l | grep -q` would make unzip exit via
+# SIGPIPE on large listings and report a false MISSING.
+set -u
 cd "$(dirname "$0")/.."
 
 SDK="${ANDROID_HOME:-/home/ubuntu/android-sdk}"

@@ -26,12 +26,15 @@ See `TECH_STACK.md` for exact versions and environment setup.
 
 ## Install the APK
 
+**Download (phone-friendly):** [kaalratri-release.apk from GitHub Releases](https://github.com/mohdkhatab/kaalratri/releases/download/v1.0.0/kaalratri-release.apk) (105 MB, SHA-256 `4086a0732a7641270fa90ae5e67be7e7ef7bc6d11843d24dfa3cef41f7a01e2e`)
+
 ```bash
 adb install -r build/kaalratri-release.apk
 ```
 
 Or copy `build/kaalratri-release.apk` to the phone and allow installation from unknown sources.
 
+- Source repo: https://github.com/mohdkhatab/kaalratri
 - Package: `com.kaalratri.thecurse`
 - Version: 1.0.0 (code 1)
 - ABI: arm64-v8a
